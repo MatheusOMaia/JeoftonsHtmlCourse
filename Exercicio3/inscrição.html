@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Últimas notícias</title>
+</head>
+<body>
+    <main>
+        <section>
+            <h2>Inscreva-se no nosso site</h2>
+            <p>Fique por dentro de qualquer novidade sobre Devil May Cry</p>
+
+            <form action="/sucesso" method="post">
+                <fieldset>
+                    <legend>Dados Pessoais</legend>
+
+                    <div class="form-group">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" required minlength="3" placeholder="Digite seu nome">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required placeholder="seuemail@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="nascimento">Data de nascimento:</label>
+                        <input type="date" id="nascimento" name="nascimento" required minlength="3">
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <legend>Frequência de envios e cor</legend>
+
+                    <div class="form-group">
+                        <label for="frequencia">Frequência de envios(entre 15 à 30 dias):</label>
+                        <input type="range" id="frequencia" name="frequencia" min="15" max="30" step="1" value="15">
+                    </div>
+                    <div class="form-group">
+                        <label for="cor-tema">Cor do Tema das atualizações:</label>
+                        <input type="color" id="cor-tema" name="cor-tema" value="007bff">
+                    </div>
+                </fieldset>
+                <button type="submit">Finalizar Inscrição</button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

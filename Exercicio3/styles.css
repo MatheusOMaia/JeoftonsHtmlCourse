@@ -1,0 +1,17 @@
+/* Game Card */
+.game-card{border: 1px solid #eee; padding: 1.5rem; border-radius: 8px;}
+.game-card__title{font-size: 1.25rem; margin-bottom: 0.75rem; color: #333;}
+.game-card__summary{font-size: 1rem; color: #666; line-height:1.6;}
+
+
+/*Reset global profissional */
+*, *::before, *::after{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Espaçamento entre cards */
+.game-card + .game-card{
+    margin-top: 2rem; /* Garante um espaçamento consistente entre os cards */
+}
